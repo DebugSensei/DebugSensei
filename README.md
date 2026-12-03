@@ -32,7 +32,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **Aivilon** *(contract, 2025)* | Real-time camera analytics for a burger restaurant on a dedicated NVIDIA A100 server: staff arrival recognition, burger counting with statistics, break tracking with an automatic alert after 15 minutes — off raw RTSP streams | `Python` `OpenCV` `face_recognition` `RTSP` `CUDA` |
-| **[CAM-01 Kabukicho](https://github.com/DebugSensei/cam01-kabukicho)** | Street-level attention analytics from a single public camera in Tokyo: 3,359 people tracked in one hour, attention measured per storefront, faces anonymised by design | `Python` `Detection` `Tracking` `Pose estimation` |
+| **[CAM-01 Kabukicho](https://github.com/DebugSensei/cam01-kabukicho)** | Street-level attention analytics from a single public camera in Tokyo: 3,359 tracks in one recorded hour, attention measured per storefront, faces anonymised by design | `Python` `Detection` `Tracking` `Pose estimation` |
 | **FastyAds** *(building)* | AI content platform for e-commerce — generates UGC photos, marketing videos, and copy. Built solo, full-stack | `TypeScript` `React` `Node.js` `PostgreSQL` |
 | **Mixora** *(2025, with a partner)* | Custom-apparel marketplace — design in-browser, orders auto-flow to Printify for on-demand printing | `TypeScript` `React` `PostgreSQL` `Printify` |
 | **KanGram** *(consulting)* | Telegram task-management system with role-based access control | `TypeScript` `Node.js` `PostgreSQL` `TypeORM` `Docker` |
