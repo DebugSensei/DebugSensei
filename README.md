@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=520&height=70&duration=4000&lines=Hi+There!+%F0%9F%91%8B;I'm+Ivan!;Backend+%2B+AI+Developer+%F0%9F%A4%96;Python+%E2%80%A2+TypeScript+%E2%80%A2+OpenCV;Computer+Vision+%26+AI+Bots+%F0%9F%91%81%EF%B8%8F"/>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=520&height=70&duration=4000&lines=Hi+There!+%F0%9F%91%8B;I'm+Ivan!;AI+Engineer+%F0%9F%A4%96;Python+%E2%80%A2+TypeScript+%E2%80%A2+OpenCV;Computer+Vision+%26+AI+Bots+%F0%9F%91%81%EF%B8%8F"/>
 
 </div>
 
@@ -18,12 +18,12 @@
 
 ### About me
 
-- **4+ years** building real products — self-taught, mostly solo and small teams
+- **Freelance since 2019** — building real products, mostly solo and in small teams
 - Focused on **AI integration**, **computer vision**, and **generative bots**
 - Built **real-time CV pipelines** on live camera feeds: face-recognition attendance, automated counting, presence tracking with alerts
 - Shipped **AI products**: a custom-apparel marketplace with automated print fulfilment, and an AI content-generation platform
 - Comfortable owning the **whole thing** — backend, integrations, generation pipelines, deploy
-- Open to **contract & remote work** in AI / CV / backend / automation
+- Open to **freelance projects & remote roles** in AI / CV / backend / automation
 
 ---
 
@@ -31,12 +31,13 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Aivilon** *(contract)* | Real-time camera analytics: face-recognition attendance, automated product counting, presence tracking + alerts — off raw RTSP streams | `Python` `OpenCV` `face_recognition` `RTSP` |
+| **Aivilon** *(contract, 2025)* | Real-time camera analytics for a burger restaurant on a dedicated NVIDIA A100 server: staff arrival recognition, burger counting with statistics, break tracking with an automatic alert after 15 minutes — off raw RTSP streams | `Python` `OpenCV` `face_recognition` `RTSP` `CUDA` |
+| **[CAM-01 Kabukicho](https://github.com/DebugSensei/cam01-kabukicho)** | Street-level attention analytics from a single public camera in Tokyo: 3,359 people tracked in one hour, attention measured per storefront, faces anonymised by design | `Python` `Detection` `Tracking` `Pose estimation` |
 | **FastyAds** *(building)* | AI content platform for e-commerce — generates UGC photos, marketing videos, and copy. Built solo, full-stack | `TypeScript` `React` `Node.js` `PostgreSQL` |
-| **[Mixora](https://mixora.market)** *(live)* | Custom-apparel marketplace — design in-browser, orders auto-flow to Printify for on-demand printing | `TypeScript` `React` `PostgreSQL` `Printify` |
+| **Mixora** *(2025, with a partner)* | Custom-apparel marketplace — design in-browser, orders auto-flow to Printify for on-demand printing | `TypeScript` `React` `PostgreSQL` `Printify` |
 | **KanGram** *(consulting)* | Telegram task-management system with role-based access control | `TypeScript` `Node.js` `PostgreSQL` `TypeORM` `Docker` |
 | **AI content bot** *(live)* | Telegram bot generating images & video on demand from user prompts | `Python` `Telegram API` `Generative AI` |
-| **PDF → Markdown pipeline** | Converted **3M+** PDFs of wildly different layouts into clean Markdown, at scale | `Python` `Parsing` `Data processing` |
+| **PDF → Markdown pipeline** *(client project)* | Converted **3M+** PDFs of very different layouts, including newspapers, into one clean Markdown format — tables, text, headings and images, stored in a database | `Python` `Parsing` `Data processing` |
 | **Roblox games ×2** *(shipped)* | A 2.5D bottle-flip race and a lucky-block collector with an in-game economy — built, published, marketed | `Roblox` `Luau` |
 
 ---
