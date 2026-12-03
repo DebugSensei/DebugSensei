@@ -45,7 +45,7 @@
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-poda/)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ivan_Poda)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blondblessed)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:debugsenseirbx@gmail.com)
 
 ---
@@ -111,6 +111,6 @@
 
 <div align="center">
 
-**Open to AI / CV / backend contracts — [tell me the problem](https://t.me/Ivan_Poda).** 💫
+**Open to AI / CV / backend contracts — [tell me the problem](https://t.me/blondblessed).** 💫
 
 </div>
