@@ -35,7 +35,7 @@
 | **[CAM-01 Kabukicho](https://github.com/DebugSensei/cam01-kabukicho)** | Street-level attention analytics from a single public camera in Tokyo: 3,359 tracks in one recorded hour, attention measured per storefront, faces anonymised by design | `Python` `Detection` `Tracking` `Pose estimation` |
 | **[FastyAds](https://fastyads.ai)** *(client project, live)* | AI content platform for e-commerce — generates UGC photos, marketing videos, and copy. Built solo, full-stack, for a client (code under NDA) | `TypeScript` `React` `Node.js` `PostgreSQL` |
 | **Mixora** *(2025, with a partner)* | Custom-apparel marketplace — design in-browser, orders auto-flow to Printify for on-demand printing | `TypeScript` `React` `PostgreSQL` `Printify` |
-| **KanGram** *(consulting)* | Telegram task-management system with role-based access control | `TypeScript` `Node.js` `PostgreSQL` `TypeORM` `Docker` |
+| **[KanGram](https://t.me/KanGramBot)** *(consulting)* | Telegram task-management system with role-based access control | `TypeScript` `Node.js` `PostgreSQL` `TypeORM` `Docker` |
 | **AI content bot** *(live)* | Telegram bot generating images & video on demand from user prompts | `Python` `Telegram API` `Generative AI` |
 | **PDF → Markdown pipeline** *(client project)* | Converted **3M+** PDFs of very different layouts, including newspapers, into one clean Markdown format — tables, text, headings and images, stored in a database | `Python` `Parsing` `Data processing` |
 | **Roblox games ×2** *(shipped)* | A 2.5D bottle-flip race and a lucky-block collector with an in-game economy — built, published, marketed | `Roblox` `Luau` |
@@ -89,23 +89,6 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-0052CC?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DebugSensei&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DebugSensei&layout=compact&langs_count=8&theme=tokyonight"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DebugSensei&theme=tokyo-night"/>
-
-</div>
 
 ---
 
